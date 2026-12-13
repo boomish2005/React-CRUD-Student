@@ -1,0 +1,47 @@
+{
+  "students": [
+    {
+      "id": "-jR2FN6Yzyk",
+      "name": "Vivek",
+      "place": "madurai",
+      "phone": "9442667478"
+    },
+    {
+      "id": "w2WB_SoQxtY",
+      "name": "Vivek",
+      "place": "karur",
+      "phone": "9876543215"
+    },
+    {
+      "id": "fAvphr11Lu4",
+      "name": "kela",
+      "place": "van",
+      "phone": "7855"
+    },
+    {
+      "id": "C_Y2Gv24030",
+      "name": "Boomish S",
+      "place": "madurai",
+      "phone": "9442667478"
+    },
+    {
+      "id": "YHvI7Il3DOs",
+      "name": "Boomish S",
+      "place": "madurai",
+      "phone": "9442667478"
+    },
+    {
+      "id": "x2rIxqgcl1Q",
+      "name": "Boomish S",
+      "place": "madurai",
+      "phone": "9442667478"
+    },
+    {
+      "id": "6cQDnutzFcU",
+      "name": "kavsiya",
+      "place": "gujarat",
+      "phone": "98885"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
